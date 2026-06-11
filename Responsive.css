@@ -1,0 +1,336 @@
+
+html {
+    font-size: 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+#two,
+.neuf,
+.last {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+.slideshow,
+.toolplate,
+.dix,
+.minimal,
+.formfill {
+    width: 100%;
+}
+
+
+.slideshow {
+    height: auto;
+    aspect-ratio: 4 / 3;
+}
+
+
+#two {
+    padding: 2rem 5%;
+}
+
+.neuf {
+    padding: 4rem 5%;
+}
+
+.last {
+    padding: 4rem 5%;
+}
+
+/*MOBILE (Default / Up to 479px)*/
+
+@media (max-width: 479px) {
+
+    body {
+        padding-top: 90px;
+    }
+
+    .uno {
+        padding: 0 1.25rem;
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 0.57rem;
+        padding: 0.3rem 0.9rem;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+
+    .list{
+        position: fixed;
+    }
+
+    .cson {
+        display: flex;
+        flex-direction: row;
+        align-items:flex-start;
+        text-align: left;
+        gap: 0.5rem;
+        font-size: 1.2rem;
+        flex-wrap: nowrap;
+        padding: 1rem 0;
+    }
+
+    #two {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    #one {
+        text-align: left;
+        max-width: 100%;
+    }
+
+    .dos {
+        font-size: 1.8rem;
+    }
+
+    .tres {
+        font-size: 0.95rem;
+    }
+
+    .quatres {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .list {
+        width: 80%;
+        max-width: 280px;
+        padding: 6rem 1.5rem;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .layout .services {
+        border-right: none;
+    }
+
+    .services {
+        padding: 2rem 1.5rem;
+    }
+
+    .card {
+        font-size: 2rem;
+    }
+
+    .cinq,
+    .about {
+        font-size: 2rem;
+    }
+
+    .neuf {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .choose {
+        font-size: 1.8rem;
+    }
+
+    .toolplate {
+        padding: 0;
+    }
+
+    .last {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .onze {
+        font-size: 1.8rem;
+    }
+
+    
+}
+
+/*TABLETS (480px - 767px)*/
+
+@media (min-width: 480px) and (max-width: 767px) {
+
+    .uno {
+        padding: 0 1.25rem;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+
+    .list{
+        position: fixed;
+    }
+
+    #two {
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+
+    #one {
+        text-align: left;
+        max-width: 100%;
+    }
+
+    .layout {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .layout .services:nth-child(3n) {
+        border-right: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .layout .services:nth-child(2n) {
+        border-right: none;
+    }
+
+    .neuf {
+        flex-direction: column;
+    }
+
+    .last {
+        flex-direction: column;
+    }
+
+    .cinq,
+    .about {
+        font-size: 2.2rem;
+    }
+
+    
+}
+
+/*SMALL LAPTOPS / LARGE TABLETS(768px - 1023px)*/
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .uno {
+        padding: 0 7%;
+    }
+
+    #two {
+        gap: 2rem;
+    }
+
+    .layout {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .layout .services:nth-child(3n) {
+        border-right: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .layout .services:nth-child(2n) {
+        border-right: none;
+    }
+
+    .neuf {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dix,
+    .toolplate {
+        max-width: 800px;
+    }
+
+    .last {
+        gap: 2rem;
+    }
+
+    
+}
+
+/*DESKTOP (1024px+)*/
+
+@media (min-width: 1024px) {
+
+    .menu-btn{
+        display: none;
+    }
+
+    .list{
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 0;
+        background: none;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 2rem;
+
+        right: 0;
+    }
+
+    .list li{
+        margin-bottom: 0;
+    }
+
+    .list a{
+        background: none;
+        box-shadow: none;
+        padding: 0;
+        border-radius: 0;
+        font-size: 0.95rem;
+    }
+   
+  
+    #two {
+        flex-direction: row;
+    }
+
+    .neuf {
+        flex-direction: row;
+    }
+
+    .last {
+        flex-direction: row;
+    }
+
+    .layout {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .slideshow {
+        max-width: 600px;
+    }
+}
+
+/*LARGE DESKTOPS (1440px+)*/
+
+@media (min-width: 1440px) {
+
+    html {
+        font-size: 17px;
+    }
+
+    .uno {
+        padding: 0 12%;
+    }
+
+    #two,
+    .neuf,
+    .last {
+        max-width: 1600px;
+    }
+
+    .layout {
+        max-width: 1500px;
+        margin: 0 auto;
+    }
+}
